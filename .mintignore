@@ -11,3 +11,13 @@ AGENTS.md
 
 # Tooling, not pages
 pnpm-lock.yaml
+
+# Offline while the docs are updated. Revert this commit to bring them back.
+/onboarding/
+/trading/
+/lattica-101.mdx
+/team.mdx
+/referrals.mdx
+/audits.mdx
+/bug-bounty.mdx
+/brand-kit.mdx

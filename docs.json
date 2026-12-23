@@ -34,47 +34,7 @@
     "latex": false
   },
   "navigation": {
-    "pages": [
-      {
-        "group": "Overview",
-        "root": "index",
-        "expanded": true,
-        "pages": ["lattica-101", "team"]
-      },
-      {
-        "group": "Onboarding",
-        "root": "onboarding/index",
-        "expanded": true,
-        "pages": [
-          "onboarding/start-trading",
-          "onboarding/borrow",
-          "onboarding/leverage-trade",
-          "onboarding/provide-liquidity",
-          "onboarding/export-email-wallet",
-          "onboarding/testnet-faucet"
-        ]
-      },
-      {
-        "group": "Trading",
-        "root": "trading/index",
-        "expanded": true,
-        "pages": [
-          "trading/fees",
-          "trading/leverage-terms",
-          "trading/market-selection",
-          "trading/order-types",
-          "trading/margin",
-          "trading/liquidation",
-          "trading/tp-sl",
-          "trading/closing-trades",
-          "trading/slippage",
-          "trading/hotkeys"
-        ]
-      },
-      "referrals",
-      "audits",
-      "bug-bounty"
-    ]
+    "pages": ["index"]
   },
   "logo": {
     "light": "/logo/lattica-white.png",
@@ -107,6 +67,56 @@
   },
   "redirects": [
     {
+      "source": "/lattica-101",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/team",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/onboarding",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/onboarding/:slug*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/trading",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/trading/:slug*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/referrals",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/audits",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/bug-bounty",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/brand-kit",
+      "destination": "/",
+      "permanent": false
+    },
+    {
       "source": "/unlocking-liquidity.pdf",
       "destination": "https://lattica.finance/unlocking-liquidity.pdf",
       "permanent": true
@@ -117,7 +127,7 @@
       "permanent": true
     }
   ],
-  "description": "Trade with leverage up to 10x, borrow against your positions, and learn about the mechanics that make it all possible. Finally, trade the markets you want, on the venues you know, with the capital you need.",
+  "description": "The Lattica docs are offline while we update them.",
   "icons": {
     "library": "lucide"
   }
